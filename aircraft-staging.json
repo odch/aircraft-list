@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-11-23T17:06:00.692459+00:00",
-  "total_count": 3134,
+  "last_updated": "2026-11-30T18:03:09.455845+00:00",
+  "total_count": 3133,
   "aircraft": [
     {
       "registration": "D-0074",
@@ -3958,12 +3958,6 @@
       "mtom": null
     },
     {
-      "registration": "HB-5512",
-      "icao_aircraft_type": "ULAC",
-      "aircraft_type": "Ultralight (3-axis control)",
-      "mtom": null
-    },
-    {
       "registration": "HB-552",
       "icao_aircraft_type": "GLID",
       "aircraft_type": "Glider",
@@ -4408,6 +4402,12 @@
       "mtom": 89000
     },
     {
+      "registration": "HB-AWC",
+      "icao_aircraft_type": "A21N",
+      "aircraft_type": "Aeroplane",
+      "mtom": 89000
+    },
+    {
       "registration": "HB-AYE",
       "icao_aircraft_type": "A20N",
       "aircraft_type": "Aeroplane",
@@ -4517,6 +4517,12 @@
     },
     {
       "registration": "HB-AZL",
+      "icao_aircraft_type": "E295",
+      "aircraft_type": "Aeroplane",
+      "mtom": 61500
+    },
+    {
+      "registration": "HB-AZM",
       "icao_aircraft_type": "E295",
       "aircraft_type": "Aeroplane",
       "mtom": 61500
@@ -6676,12 +6682,6 @@
       "mtom": 750
     },
     {
-      "registration": "HB-EZG",
-      "icao_aircraft_type": "PZ04",
-      "aircraft_type": "Aeroplane",
-      "mtom": 1350
-    },
-    {
       "registration": "HB-EZS",
       "icao_aircraft_type": "M5",
       "aircraft_type": "Aeroplane",
@@ -6725,6 +6725,12 @@
     },
     {
       "registration": "HB-FGA",
+      "icao_aircraft_type": "PC12",
+      "aircraft_type": "Aeroplane",
+      "mtom": 4740
+    },
+    {
+      "registration": "HB-FGB",
       "icao_aircraft_type": "PC12",
       "aircraft_type": "Aeroplane",
       "mtom": 4740
@@ -6911,12 +6917,6 @@
     },
     {
       "registration": "HB-FSP26",
-      "icao_aircraft_type": "PC12",
-      "aircraft_type": "Aeroplane",
-      "mtom": 4740
-    },
-    {
-      "registration": "HB-FSR28",
       "icao_aircraft_type": "PC12",
       "aircraft_type": "Aeroplane",
       "mtom": 4740
@@ -7379,6 +7379,12 @@
     },
     {
       "registration": "HB-IHD",
+      "icao_aircraft_type": "A359",
+      "aircraft_type": "Aeroplane",
+      "mtom": 275000
+    },
+    {
+      "registration": "HB-IHE",
       "icao_aircraft_type": "A359",
       "aircraft_type": "Aeroplane",
       "mtom": 275000
@@ -8266,6 +8272,12 @@
       "mtom": 89000
     },
     {
+      "registration": "HB-JPH",
+      "icao_aircraft_type": "A21N",
+      "aircraft_type": "Aeroplane",
+      "mtom": 89000
+    },
+    {
       "registration": "HB-JRH",
       "icao_aircraft_type": "GLEX",
       "aircraft_type": "Aeroplane",
@@ -8501,18 +8513,6 @@
     },
     {
       "registration": "HB-JYD",
-      "icao_aircraft_type": "A320",
-      "aircraft_type": "Aeroplane",
-      "mtom": 73500
-    },
-    {
-      "registration": "HB-JZR",
-      "icao_aircraft_type": "A320",
-      "aircraft_type": "Aeroplane",
-      "mtom": 75500
-    },
-    {
-      "registration": "HB-JZX",
       "icao_aircraft_type": "A320",
       "aircraft_type": "Aeroplane",
       "mtom": 73500
@@ -15196,12 +15196,6 @@
       "mtom": 4853
     },
     {
-      "registration": "HB-VUY5",
-      "icao_aircraft_type": "PC24",
-      "aircraft_type": "Aeroplane",
-      "mtom": 8500
-    },
-    {
       "registration": "HB-VVA",
       "icao_aircraft_type": "PC24",
       "aircraft_type": "Aeroplane",
@@ -15287,6 +15281,12 @@
     },
     {
       "registration": "HB-VZT5",
+      "icao_aircraft_type": "PC24",
+      "aircraft_type": "Aeroplane",
+      "mtom": 8500
+    },
+    {
+      "registration": "HB-VZV5",
       "icao_aircraft_type": "PC24",
       "aircraft_type": "Aeroplane",
       "mtom": 8500
@@ -18176,12 +18176,6 @@
       "icao_aircraft_type": "R66",
       "aircraft_type": "Helicopter",
       "mtom": 1225
-    },
-    {
-      "registration": "HB-ZTN",
-      "icao_aircraft_type": "EC30",
-      "aircraft_type": "Helicopter",
-      "mtom": 2500
     },
     {
       "registration": "HB-ZTO",

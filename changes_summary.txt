@@ -6,36 +6,38 @@ AIRCRAFT REGISTRY CHANGE SUMMARY
 
 Staging:    aircraft-staging.json
             Version: 1.0.0
+            Updated: 2026-11-30T18:03:09.455845+00:00
+            Count:   3,133
+
+Production: aircraft.json
+            Version: 1.0.68
             Updated: 2026-11-23T17:06:00.692459+00:00
             Count:   3,134
 
-Production: aircraft.json
-            Version: 1.0.67
-            Updated: 2026-11-16T14:31:07.245844+00:00
-            Count:   3,131
-
 CHANGE STATISTICS:
-  Added aircraft:         7
-  Removed aircraft:       4
+  Added aircraft:         6
+  Removed aircraft:       7
   Modified aircraft:      0
-  Total changes:         11
+  Total changes:         13
 
-📍 ADDED AIRCRAFT (7)
+📍 ADDED AIRCRAFT (6)
 ----------------------------------------------------------------------
-  HB-AWB       | A21N     | Aeroplane
-  HB-EDJ       | RALL     | Aeroplane
-  HB-FSZ26     | PC12     | Aeroplane
-  HB-HDD7      | PC7      | Aeroplane
-  HB-JAC       | FA8X     | Aeroplane
-  HB-TIT       | EC45     | Helicopter
-  HB-VZR5      | PC24     | Aeroplane
+  HB-AWC       | A21N     | Aeroplane
+  HB-AZM       | E295     | Aeroplane
+  HB-FGB       | PC12     | Aeroplane
+  HB-IHE       | A359     | Aeroplane
+  HB-JPH       | A21N     | Aeroplane
+  HB-VZV5      | PC24     | Aeroplane
 
-🗑️  REMOVED AIRCRAFT (4)
+🗑️  REMOVED AIRCRAFT (7)
 ----------------------------------------------------------------------
-  HB-FQD28     | PC12     | Aeroplane
-  HB-FSQ28     | PC12     | Aeroplane
-  HB-VZJ5      | PC24     | Aeroplane
-  HB-VZO5      | PC24     | Aeroplane
+  HB-5512      | ULAC     | Ultralight (3-axis control)
+  HB-EZG       | PZ04     | Aeroplane
+  HB-FSR28     | PC12     | Aeroplane
+  HB-JZR       | A320     | Aeroplane
+  HB-JZX       | A320     | Aeroplane
+  HB-VUY5      | PC24     | Aeroplane
+  HB-ZTN       | EC30     | Helicopter
 
 ======================================================================
 NEXT STEPS:
