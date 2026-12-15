@@ -6,53 +6,37 @@ AIRCRAFT REGISTRY CHANGE SUMMARY
 
 Staging:    aircraft-staging.json
             Version: 1.0.0
-            Updated: 2026-12-07T18:09:46.451584+00:00
+            Updated: 2026-12-15T00:11:09.990733+00:00
             Count:   3,128
 
 Production: aircraft.json
-            Version: 1.0.69
-            Updated: 2026-11-30T18:03:09.455845+00:00
-            Count:   3,133
+            Version: 1.0.70
+            Updated: 2026-12-07T18:09:46.451584+00:00
+            Count:   3,128
 
 CHANGE STATISTICS:
-  Added aircraft:         9
-  Removed aircraft:      14
-  Modified aircraft:      1
-  Total changes:         24
+  Added aircraft:         6
+  Removed aircraft:       6
+  Modified aircraft:      0
+  Total changes:         12
 
-📍 ADDED AIRCRAFT (9)
+📍 ADDED AIRCRAFT (6)
 ----------------------------------------------------------------------
-  HB-FQF28     | PC12     | Aeroplane
-  HB-FQQ29     | PC12     | Aeroplane
-  HB-HDE7      | PC7      | Aeroplane
-  HB-TIU       | EC45     | Helicopter
-  HB-VZU5      | PC24     | Aeroplane
-  HB-VZW4      | PC24     | Aeroplane
-  HB-VZY5      | PC24     | Aeroplane
-  HB-ZAD       | B06      | Helicopter
-  HB-ZUH       | AS50     | Helicopter
+  HB-FQO29     | PC12     | Aeroplane
+  HB-FQR29     | PC12     | Aeroplane
+  HB-GLD       | BE20     | Aeroplane
+  HB-IFD       | A359     | Aeroplane
+  HB-VZX5      | PC24     | Aeroplane
+  HB-VZZ5      | PC24     | Aeroplane
 
-🗑️  REMOVED AIRCRAFT (14)
+🗑️  REMOVED AIRCRAFT (6)
 ----------------------------------------------------------------------
-  HB-FRD28     | PC12     | Aeroplane
-  HB-FSN28     | PC12     | Aeroplane
-  HB-FSP26     | PC12     | Aeroplane
-  HB-FST28     | PC12     | Aeroplane
-  HB-FSU28     | PC12     | Aeroplane
-  HB-FSV27     | PC12     | Aeroplane
-  HB-FSW28     | PC12     | Aeroplane
-  HB-KPM       | SR22     | Aeroplane
-  HB-QDW       | BALL     | Balloon (Hot-air)
-  HB-QST       | BALL     | Balloon (Hot-air)
-  HB-VBQ       | PC24     | Aeroplane
-  HB-VZM4      | PC24     | Aeroplane
-  HB-XKA       | KA27     | Helicopter
-  HB-ZZR       | A109     | Helicopter
-
-✏️  MODIFIED AIRCRAFT (1)
-----------------------------------------------------------------------
-  HB-ZZC:
-    mtom: 8350 → 8600
+  HB-FSC26     | PC12     | Aeroplane
+  HB-FSY27     | PC12     | Aeroplane
+  HB-JVX       | E190     | Aeroplane
+  HB-KAR       | TWEN     | Aeroplane
+  HB-VVO       | PC24     | Aeroplane
+  HB-VZF5      | PC24     | Aeroplane
 
 ======================================================================
 NEXT STEPS:
