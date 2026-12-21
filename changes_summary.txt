@@ -6,37 +6,42 @@ AIRCRAFT REGISTRY CHANGE SUMMARY
 
 Staging:    aircraft-staging.json
             Version: 1.0.0
-            Updated: 2026-12-15T00:11:09.990733+00:00
+            Updated: 2026-12-21T13:59:12.430502+00:00
             Count:   3,128
 
 Production: aircraft.json
-            Version: 1.0.70
-            Updated: 2026-12-07T18:09:46.451584+00:00
+            Version: 1.0.71
+            Updated: 2026-12-15T00:11:09.990733+00:00
             Count:   3,128
 
 CHANGE STATISTICS:
   Added aircraft:         6
   Removed aircraft:       6
-  Modified aircraft:      0
-  Total changes:         12
+  Modified aircraft:      1
+  Total changes:         13
 
 📍 ADDED AIRCRAFT (6)
 ----------------------------------------------------------------------
-  HB-FQO29     | PC12     | Aeroplane
-  HB-FQR29     | PC12     | Aeroplane
-  HB-GLD       | BE20     | Aeroplane
-  HB-IFD       | A359     | Aeroplane
-  HB-VZX5      | PC24     | Aeroplane
-  HB-VZZ5      | PC24     | Aeroplane
+  HB-3437      | GLID     | Glider
+  HB-FQS27     | PC12     | Aeroplane
+  HB-FQT29     | PC12     | Aeroplane
+  HB-VSB6      | PC24     | Aeroplane
+  HB-VSC6      | PC24     | Aeroplane
+  HB-YMR       | SLG4     | Homebuilt Airplane
 
 🗑️  REMOVED AIRCRAFT (6)
 ----------------------------------------------------------------------
-  HB-FSC26     | PC12     | Aeroplane
-  HB-FSY27     | PC12     | Aeroplane
-  HB-JVX       | E190     | Aeroplane
-  HB-KAR       | TWEN     | Aeroplane
-  HB-VVO       | PC24     | Aeroplane
-  HB-VZF5      | PC24     | Aeroplane
+  HB-EWE       | BE23     | Aeroplane
+  HB-FQN28     | PC12     | Aeroplane
+  HB-FSX28     | PC12     | Aeroplane
+  HB-FSZ26     | PC12     | Aeroplane
+  HB-QRR       | BALL     | Balloon (Hot-air)
+  HB-VZQ4      | PC24     | Aeroplane
+
+✏️  MODIFIED AIRCRAFT (1)
+----------------------------------------------------------------------
+  HB-KIO:
+    mtom: 999 → 1134
 
 ======================================================================
 NEXT STEPS:

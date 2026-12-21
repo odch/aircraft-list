@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-15T00:11:09.990733+00:00",
+  "last_updated": "2026-12-21T13:59:12.430502+00:00",
   "total_count": 3128,
   "aircraft": [
     {
@@ -3550,6 +3550,12 @@
       "mtom": 525
     },
     {
+      "registration": "HB-3437",
+      "icao_aircraft_type": "GLID",
+      "aircraft_type": "Glider",
+      "mtom": 454
+    },
+    {
       "registration": "HB-3439",
       "icao_aircraft_type": "GLID",
       "aircraft_type": "Glider",
@@ -6598,12 +6604,6 @@
       "mtom": 1030
     },
     {
-      "registration": "HB-EWE",
-      "icao_aircraft_type": "BE23",
-      "aircraft_type": "Aeroplane",
-      "mtom": 1043
-    },
-    {
       "registration": "HB-EWG",
       "icao_aircraft_type": "BE33",
       "aircraft_type": "Aeroplane",
@@ -6892,12 +6892,6 @@
       "mtom": 4740
     },
     {
-      "registration": "HB-FQN28",
-      "icao_aircraft_type": "PC12",
-      "aircraft_type": "Aeroplane",
-      "mtom": 4740
-    },
-    {
       "registration": "HB-FQO29",
       "icao_aircraft_type": "PC12",
       "aircraft_type": "Aeroplane",
@@ -6922,19 +6916,19 @@
       "mtom": 4740
     },
     {
+      "registration": "HB-FQS27",
+      "icao_aircraft_type": "PC12",
+      "aircraft_type": "Aeroplane",
+      "mtom": 4740
+    },
+    {
+      "registration": "HB-FQT29",
+      "icao_aircraft_type": "PC12",
+      "aircraft_type": "Aeroplane",
+      "mtom": 4740
+    },
+    {
       "registration": "HB-FSS28",
-      "icao_aircraft_type": "PC12",
-      "aircraft_type": "Aeroplane",
-      "mtom": 4740
-    },
-    {
-      "registration": "HB-FSX28",
-      "icao_aircraft_type": "PC12",
-      "aircraft_type": "Aeroplane",
-      "mtom": 4740
-    },
-    {
-      "registration": "HB-FSZ26",
       "icao_aircraft_type": "PC12",
       "aircraft_type": "Aeroplane",
       "mtom": 4740
@@ -8959,7 +8953,7 @@
       "registration": "HB-KIO",
       "icao_aircraft_type": "M7",
       "aircraft_type": "Aeroplane",
-      "mtom": 999
+      "mtom": 1134
     },
     {
       "registration": "HB-KIP",
@@ -12538,12 +12532,6 @@
       "mtom": 2699
     },
     {
-      "registration": "HB-QRR",
-      "icao_aircraft_type": "BALL",
-      "aircraft_type": "Balloon (Hot-air)",
-      "mtom": 1173
-    },
-    {
       "registration": "HB-QRS",
       "icao_aircraft_type": "BALL",
       "aircraft_type": "Balloon (Hot-air)",
@@ -15136,6 +15124,18 @@
       "mtom": 8005
     },
     {
+      "registration": "HB-VSB6",
+      "icao_aircraft_type": "PC24",
+      "aircraft_type": "Aeroplane",
+      "mtom": 8500
+    },
+    {
+      "registration": "HB-VSC6",
+      "icao_aircraft_type": "PC24",
+      "aircraft_type": "Aeroplane",
+      "mtom": 8500
+    },
+    {
       "registration": "HB-VTM",
       "icao_aircraft_type": "PC24",
       "aircraft_type": "Aeroplane",
@@ -15197,12 +15197,6 @@
     },
     {
       "registration": "HB-VZP5",
-      "icao_aircraft_type": "PC24",
-      "aircraft_type": "Aeroplane",
-      "mtom": 8500
-    },
-    {
-      "registration": "HB-VZQ4",
       "icao_aircraft_type": "PC24",
       "aircraft_type": "Aeroplane",
       "mtom": 8500
@@ -16676,6 +16670,12 @@
       "icao_aircraft_type": "RV7",
       "aircraft_type": "Homebuilt Airplane",
       "mtom": 817
+    },
+    {
+      "registration": "HB-YMR",
+      "icao_aircraft_type": "SLG4",
+      "aircraft_type": "Homebuilt Airplane",
+      "mtom": 950
     },
     {
       "registration": "HB-YMT",
